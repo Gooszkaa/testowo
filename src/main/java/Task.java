@@ -1,3 +1,4 @@
+// Zaktualizowano: 15 stycznia 2025 - Nauka przepływu pracy Git
 package org.example;
 
 public class Task {
